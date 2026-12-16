@@ -11,7 +11,7 @@ export const MODULOS_SIDEBAR = [
   },
   {
     id: 'logistica',
-    titulo: 'Solicitudes y Logística del huevo',
+    titulo: 'Solicitudes y Logística',
     subtitulo: 'Lotes, rutas y tránsito',
   },
   {

@@ -1,0 +1,44 @@
+name: Deploy EcoRAEE Frontend to S3
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'Fronted/ecoraee-frontend/**'
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy-frontend:
+    name: Build and Deploy Frontend to S3
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: Fronted/ecoraee-frontend/package-lock.json
+
+      - name: Install dependencies and build frontend
+        working-directory: Fronted/ecoraee-frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Configure AWS credentials via OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::760073506690:role/EcoRAEE-GitHubActions-S3-Role
+          aws-region: us-east-1
+
+      - name: Sync build artifacts to S3
+        run: aws s3 sync Fronted/ecoraee-frontend/dist/ s3://ecoraee-frontend-emilio-2026 --delete

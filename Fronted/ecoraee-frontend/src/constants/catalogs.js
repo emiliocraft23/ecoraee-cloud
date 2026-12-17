@@ -1,11 +1,11 @@
 export const API_BASE_URL =
-  import.meta.env.VITE_API_URL || 'http://3.80.95.155:8000'
+  import.meta.env.VITE_API_URL || 'http://44.199.254.2:8000'
 
 export const API_TRAZABILIDAD_URL =
-  import.meta.env.VITE_API_TRAZABILIDAD_URL || 'http://32.202.238.190:8001'
+  import.meta.env.VITE_API_TRAZABILIDAD_URL || 'http://3.88.206.91:8001'
 
 export const API_EVIDENCIAS_URL =
-  import.meta.env.VITE_API_EVIDENCIAS_URL || 'http://98.94.80.72:8002'
+  import.meta.env.VITE_API_EVIDENCIAS_URL || 'http://3.88.201.141:8002'
 
 export const CATEGORIAS = [
   {

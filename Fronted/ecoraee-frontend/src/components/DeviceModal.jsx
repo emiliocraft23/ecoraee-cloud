@@ -146,7 +146,7 @@ export default function DeviceModal({
                 placeholder="Ej. 101"
                 value={form.secuencia_dispositivo}
                 onChange={handleChange}
-                className="w-full rounded-xl border border-slate-200 bg-slate-50/60 px-3.5 py-2.5 font-mono text-sm text-slate-900 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-100 dark:focus:border-[#EAAA00] dark:focus:ring-[#EAAA00]/15"
+                className="w-full rounded-xl border border-slate-200 bg-slate-50/60 px-3.5 py-2.5 font-mono text-sm text-slate-900 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-100 dark:focus:border-[#EAAA00] dark:focus:bg-[#0b1426] dark:focus:ring-[#EAAA00]/15"
               />
             </div>
 
@@ -169,7 +169,7 @@ export default function DeviceModal({
                   placeholder="Ej. 1.45"
                   value={form.peso_kg}
                   onChange={handleChange}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50/60 py-2.5 pr-11 pl-3.5 font-mono text-sm text-slate-900 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-100 dark:focus:border-[#EAAA00] dark:focus:ring-[#EAAA00]/15"
+                  className="w-full rounded-xl border border-slate-200 bg-slate-50/60 py-2.5 pr-11 pl-3.5 font-mono text-sm text-slate-900 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-100 dark:focus:border-[#EAAA00] dark:focus:bg-[#0b1426] dark:focus:ring-[#EAAA00]/15"
                 />
                 <span className="pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 text-xs font-semibold text-slate-400">
                   kg
@@ -195,7 +195,7 @@ export default function DeviceModal({
               placeholder="Ej. SN-UIDE-2026-001"
               value={form.num_serie}
               onChange={handleChange}
-              className="w-full rounded-xl border border-slate-200 bg-slate-50/60 px-3.5 py-2.5 font-mono text-sm text-slate-900 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-100 dark:focus:border-[#EAAA00] dark:focus:ring-[#EAAA00]/15"
+              className="w-full rounded-xl border border-slate-200 bg-slate-50/60 px-3.5 py-2.5 font-mono text-sm text-slate-900 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-100 dark:focus:border-[#EAAA00] dark:focus:bg-[#0b1426] dark:focus:ring-[#EAAA00]/15"
             />
           </div>
 

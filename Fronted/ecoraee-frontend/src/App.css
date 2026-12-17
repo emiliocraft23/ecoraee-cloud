@@ -182,3 +182,28 @@
     border-right-color: var(--border);
   }
 }
+/* Fix para menús desplegables (<select>) en modo oscuro en Windows/Chrome */
+select {
+  color-scheme: dark;
+  background-color: #111827; /* o tu color de tarjeta oscuro */
+  color: #f3f4f6;
+}
+
+select option {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+/* Si el modo claro usa una clase o atributo (ej. .light / [data-theme="light"]), respétalo */
+[data-theme="light"] select,
+.light select {
+  color-scheme: light;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+[data-theme="light"] select option,
+.light select option {
+  background-color: #ffffff;
+  color: #111827;
+}

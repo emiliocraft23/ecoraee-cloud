@@ -55,7 +55,7 @@ export default function FilterBar({
             value={filtroCategoria}
             onChange={(e) => onFiltroCategoriaChange(e.target.value)}
             aria-label="Filtrar por categoría"
-            className="flex-1 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm font-medium text-slate-700 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none sm:flex-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-200 dark:focus:border-[#EAAA00] dark:focus:ring-[#EAAA00]/15"
+            className="flex-1 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm font-medium text-slate-700 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none sm:flex-none dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-200 dark:focus:border-[#EAAA00] dark:focus:bg-[#0b1426] dark:focus:ring-[#EAAA00]/15"
           >
             <option value="Todas">Todas las categorías</option>
             {CATEGORIAS.map((cat) => (
@@ -71,7 +71,7 @@ export default function FilterBar({
               value={orden}
               onChange={(e) => onOrdenChange(e.target.value)}
               aria-label="Ordenar dispositivos"
-              className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pr-3.5 pl-9 text-sm font-medium text-slate-700 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none sm:w-auto dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-200 dark:focus:border-[#EAAA00] dark:focus:ring-[#EAAA00]/15"
+              className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pr-3.5 pl-9 text-sm font-medium text-slate-700 transition focus:border-[#910048] focus:bg-white focus:ring-4 focus:ring-[#910048]/10 focus:outline-none sm:w-auto dark:border-slate-700 dark:bg-[#0b1426] dark:text-slate-200 dark:focus:border-[#EAAA00] dark:focus:bg-[#0b1426] dark:focus:ring-[#EAAA00]/15"
             >
               <option value="secuencia_asc">Secuencia (asc)</option>
               <option value="secuencia_desc">Secuencia (desc)</option>

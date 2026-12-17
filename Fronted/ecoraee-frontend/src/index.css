@@ -23,10 +23,37 @@
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
   }
 
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
+  }
+
+  select {
+    color-scheme: light;
+  }
+
+  select option,
+  select optgroup {
+    background-color: #ffffff;
+    color: #0f172a;
+  }
+
+  .dark select {
+    color-scheme: dark;
+    background-color: #0b1426;
+    color: #f1f5f9;
+  }
+
+  .dark select option,
+  .dark select optgroup {
+    background-color: #0b1426;
+    color: #f1f5f9;
   }
 }
 
